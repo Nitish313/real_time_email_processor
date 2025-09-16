@@ -1,0 +1,7 @@
+<h1>Processed Emails</h1>
+
+<%= turbo_stream_from "emails" %>
+
+<div id="emails_list">
+  <%= render partial: "emails/list", locals: { emails: @emails } %>
+</div>

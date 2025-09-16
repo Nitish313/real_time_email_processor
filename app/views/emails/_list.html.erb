@@ -1,0 +1,15 @@
+<ul>
+  <% emails.each do |email| %>
+    <li>
+      <strong><%= email.subject %></strong> from <%= email.sender %><br>
+      <em><%= email.summary %></em>
+      <% if email.actions.any? %>
+        <ul>
+          <% email.actions.each do |action| %>
+            <li><%= action %></li>
+          <% end %>
+        </ul>
+      <% end %>
+    </li>
+  <% end %>
+</ul>
