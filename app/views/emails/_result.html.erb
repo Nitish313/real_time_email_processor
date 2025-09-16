@@ -1,0 +1,16 @@
+<div id="analysis_result">
+  <h1>Email Analysis Result</h1>
+
+  <p><strong>Summary:</strong> <%= result["summary"] %></p>
+
+  <% if result["actions"].any? %>
+    <h3>Actions:</h3>
+    <ul>
+      <% result["actions"].each do |action| %>
+        <li><%= action %></li>
+      <% end %>
+    </ul>
+  <% else %>
+    <p><em>No action items found.</em></p>
+  <% end %>
+</div>

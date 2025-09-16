@@ -1,0 +1,13 @@
+<h1>Smart Email Assistant</h1>
+
+<%= form_with url: emails_path, method: :post do |f| %>
+  <div>
+    <%= f.label :body, "Paste Email Content" %><br>
+    <%= f.text_area :body, rows: 10, cols: 80 %>
+  </div>
+  <div>
+    <%= f.submit "Process Email" %>
+  </div>
+<% end %>
+
+<div id="analysis_result"></div>

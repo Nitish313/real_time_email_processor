@@ -1,0 +1,4 @@
+<%= turbo_stream.replace "analysis_result" do %>
+  <%= render partial: "emails/result", locals: { result: @result } %>
+<% end %>
+  
